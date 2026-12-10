@@ -10,8 +10,8 @@ A public QA/testing control repo for use with [pocketprotector](https://github.c
 
 # Server List
 
-- [puppet.qa.infrastructurenerds.com](./hieradata/nodes/puppet.qa.infrastructurenerds.yaml) - puppetserver 
+- [puppet.qa.infrastructurenerds.com](./hieradata/nodes/puppet.qa.infrastructurenerds.com.yaml) - puppetserver 
 
   - take a look at the [puppetboard](https://puppetboardqa.infrastructurenerds.com/main) it generates
 
-- [monitor.qa.infrastructurenerds.com](./hieradata/nodes/monitor.qa.infrastruucturenerds.com.yaml) - nagios monitoring server
+- [monitor.qa.infrastructurenerds.com](./hieradata/nodes/monitor.qa.infrastructurenerds.com.yaml) - nagios monitoring server
