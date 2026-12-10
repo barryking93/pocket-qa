@@ -11,7 +11,7 @@ mod 'puppetlabs-nagios_core', :latest
 mod 'saz-sudo', :latest
 
 # PuppetDB + requirements
-mod 'puppetlabs-puppetdb', :latest
+mod 'puppet-openvoxdb', :latest
 mod 'puppetlabs-postgresql', :latest
 mod 'puppet-puppetboard', :latest
 mod 'puppet-python', :latest
