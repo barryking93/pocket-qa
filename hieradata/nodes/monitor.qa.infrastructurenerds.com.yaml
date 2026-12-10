@@ -1,0 +1,40 @@
+# hieradata/nodes/monitor.qa.infrastructurenerds.com.yaml
+#
+# monitoring server
+#
+
+nginx::nginx_servers:
+  'libre_qa':
+    server_name:
+      - libreqa.infrastructurenerds.com
+    listen_port: 80
+    access_log: /var/log/nginx/libreqa.access.log
+    error_log: /var/log/nginx/libreqa.error.log
+    gzip_types: text/css application/javascript text/javascript application/x-javascript image/svg+xml text/plain text/xsd text/xsl text/xml image/x-icon
+    use_default_location: false
+    server_cfg_append:
+      real_ip_header: CF-Connecting-IP
+      charset: utf-8
+      gzip: 'on'
+      expires: 4h
+nginx::nginx_locations:
+  'libre_qa_root':
+    server: 'libre_qa'
+    ssl: true
+    ssl_only: true
+    location: '/'
+    www_root: /opt/librenms/html
+    try_files:
+      - $uri
+      - $uri/
+      - /index.php?$query_string
+
+pocketprotector::monitoring::nagios::client::ip: 10.124.0.2
+
+pocketprotector::monitoring::snmp::ro_network: 127.0.0.0/8
+
+pocketprotector::netsvc::nginx: true
+
+pocketprotector::roles::assigned:
+  - dosfo3
+

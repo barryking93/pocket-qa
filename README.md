@@ -1,6 +1,17 @@
 # pocket-qa
-being a public QA/testing control repo for use with [pocketprotector](https://github.com/barryking93/pocketprotector)
 
-want to see what's going on?
+A public QA/testing control repo for use with [pocketprotector](https://github.com/barryking93/pocketprotector)
 
-take a look at the [puppetboard](https://puppetboardqa.infrastructurenerds.com/main) it generates
+# Deployment Basics
+
+* [Puppetfile](./Puppetfile) - what r10k deploys, i.e. pocketprotector and it's dependencies
+
+* [common.yaml](./hieradata/common.yaml) - site-wide configs and defaults
+
+# Server List
+
+- [puppet.qa.infrastructurenerds.com](./hieradata/nodes/puppet.qa.infrastructurenerds.yaml) - puppetserver 
+
+  - take a look at the [puppetboard](https://puppetboardqa.infrastructurenerds.com/main) it generates
+
+- [monitor.qa.infrastructurenerds.com](./hieradata/nodes/monitor.qa.infrastruucturenerds.com.yaml) - nagios monitoring server

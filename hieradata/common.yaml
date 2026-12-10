@@ -59,7 +59,10 @@ pocketprotector::puppet::server::git::url: https://github.com/barryking93/pocket
 pocketprotector::roles:
   dosfo3:
     exec:
+      #
       # DO droplets don't come with swap
+      # so, make a 2G swapfile if one doesn't already exist
+      # 
       'mkswap':
         command: '/usr/bin/fallocate -l 2G /swapfile ; /usr/bin/chmod 600 /swapfile ; /usr/bin/mkswap /swapfile ; /usr/sbin/swapon /swapfile ; echo "/swapfile       none    swap    sw      0       0" >> /etc/fstab'
         creates: /swapfile
@@ -75,6 +78,4 @@ pocketprotector::roles:
         release: main
         repos: main
         key:
-          id: 902C44B42EA9A17F8578510977B79B3FFAF7EF65
-          source: https://repos.insights.digitalocean.com/sonar-agent.asc
-
+          name: droplet-agent.asc
