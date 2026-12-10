@@ -14,6 +14,7 @@ pocketprotector::accounts:
     sshkeys:
       - 'ecdsa-sha2-nistp384 AAAAE2VjZHNhLXNoYTItbmlzdHAzODQAAAAIbmlzdHAzODQAAABhBJXkDM1yRYmWMlvMOJPBJ6k26n1X84ydt/uq/GIIX1/C0V1Fpq688nAJDmNUEVWXvW614BvBkTCbtED4ni9x7lE1dsRHMyRlbHBHTJlKju0EhbPDU4bbCeR+N4wA05AY7g== barry@svartalf.infrastructurenerds.com'
       - 'ecdsa-sha2-nistp384 AAAAE2VjZHNhLXNoYTItbmlzdHAzODQAAAAIbmlzdHAzODQAAABhBDH7bOcKemspafM6/iH6FsFtvKHAbfZv6inG7CeHWBGHLFWKRrIKTLSnCky5PY5LsenXXi78XyKdNrhn4NbVgLMrmhTD3WY/b4XlHWZhmjnpgfQP1HZUT2tDbMZLI3hAbA== barry@svirfneblin.infrastructurenerds.com'
+      - 'ecdsa-sha2-nistp384 AAAAE2VjZHNhLXNoYTItbmlzdHAzODQAAAAIbmlzdHAzODQAAABhBETqosJFpYir5Qc9jZ5cw82a7GJHHXYIxpUjtSQVwBQHV0jbx+Ir6TyVxECIMZyGX9qPP8CPFR/vEXdudFOO616Bv8jBDVW9lJqyg5GLq1ApmX4DQugcZEvXwB4hpbUf5Q== gamer@fedora'
 
 pocketprotector::files:
   '/root/.tmux.conf':
