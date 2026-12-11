@@ -86,3 +86,5 @@ pocketprotector::roles:
         repos: main
         key:
           name: droplet-agent.asc
+          source: 'https://repos.insights.digitalocean.com/sonar-agent.asc'
+
