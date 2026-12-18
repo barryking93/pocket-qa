@@ -29,7 +29,22 @@ nginx::nginx_locations:
 
 pocketprotector::monitoring::nagios::client::ip: 10.124.0.2
 
+
 pocketprotector::monitoring::snmp::ro_network: 127.0.0.0/8
+pocketprotector::monitoring::nagios::resources:
+  contact:
+    ifalerts:
+      alias: Infrastructure Nerds QAAlerts
+      service_notification_period: twentyfourseven
+      host_notification_period: twentyfourseven
+      service_notification_options: w,u,c,r
+      host_notification_options: d,r
+      service_notification_commands: notify-service-by-email
+      host_notification_commands: notify-host-by-email
+      email: alertsqa@infrastructurenerds.com
+  contactgroup:
+    alerts:
+      members: ifalerts
 
 pocketprotector::netsvc::nginx: true
 
