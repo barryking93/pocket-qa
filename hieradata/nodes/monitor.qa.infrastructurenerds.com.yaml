@@ -20,8 +20,6 @@ nginx::nginx_servers:
 nginx::nginx_locations:
   'libre_qa_root':
     server: 'libre_qa'
-    ssl: true
-    ssl_only: true
     location: '/'
     www_root: /opt/librenms/html
     try_files:
