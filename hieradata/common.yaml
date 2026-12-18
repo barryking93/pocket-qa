@@ -29,7 +29,7 @@ pocketprotector::monitoring::librenms::server: monitoring.qa.infrastructurenerds
 pocketprotector::monitoring::librenms::server::virthost: 10.124.0.2
 pocketprotector::monitoring::nagios::adminemail: alerts@infrastructurenerds.com
 pocketprotector::monitoring::nagios::adminpager: alerts@infrastructurenerds.com
-pocketprotector::monitoring::nagios::server: monitoring.qa.infrastructurenerds.com
+pocketprotector::monitoring::nagios::server: monitor.qa.infrastructurenerds.com
 pocketprotector::monitoring::nagios::server::ip: 10.124.0.2
 pocketprotector::monitoring::snmp::contact: alerts@infrastructurenerds.com
 pocketprotector::monitoring::snmp::ro_community: pocketqaANDSTUFF!
