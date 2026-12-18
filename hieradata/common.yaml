@@ -25,24 +25,24 @@ pocketprotector::files:
 # default location
 pocketprotector::location: dosfo3
 
-pocketprotector::monitoring::librenms::server: librenms.qa.infrastructurenerds.com
-pocketprotector::monitoring::librenms::server::virthost: 10.124.0.3
+pocketprotector::monitoring::librenms::server: monitoring.qa.infrastructurenerds.com
+pocketprotector::monitoring::librenms::server::virthost: 10.124.0.2
 pocketprotector::monitoring::nagios::adminemail: alerts@infrastructurenerds.com
 pocketprotector::monitoring::nagios::adminpager: alerts@infrastructurenerds.com
-pocketprotector::monitoring::nagios::server: nagios.qa.infrastructurenerds.com
-pocketprotector::monitoring::nagios::server::ip: 10.124.0.3
+pocketprotector::monitoring::nagios::server: monitoring.qa.infrastructurenerds.com
+pocketprotector::monitoring::nagios::server::ip: 10.124.0.2
 pocketprotector::monitoring::snmp::contact: alerts@infrastructurenerds.com
 pocketprotector::monitoring::snmp::ro_community: pocketqaANDSTUFF!
 pocketprotector::monitoring::snmp::ro_network: 10.124.0.0/20 
 
-pocketprotector::mta::options::relayhost: 10.124.0.3
+pocketprotector::mta::options::relayhost: 10.124.0.2
 pocketprotector::mta::aliases:
   root: alerts@infrastructurenerds.com
   postmaster: root
 pocketprotector::mta::domain: infrastructurenerds.com
 pocketprotector::mta::postfix::options::satellite: true
 pocketprotector::mta::postfix::config:
-  relayhost: '10.124.0.3'
+  relayhost: '10.124.0.s2'
 pocketprotector::mta::postfix::transport:
   - "root@%{facts.fqdn} root@%{lookup('pocketprotector::mta::domain')}"
   - "postmaster@%{facts.fqdn} postmaster@%{lookup('pocketprotector::mta::domain')}"
