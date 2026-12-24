@@ -72,8 +72,11 @@ pocketprotector::roles:
       # so, make a 2G swapfile if one doesn't already exist
       # 
       'mkswap':
-        command: '/usr/bin/fallocate -l 2G /swapfile ; /usr/bin/chmod 600 /swapfile ; /usr/bin/mkswap /swapfile ; /usr/sbin/swapon /swapfile ; echo "/swapfile       none    swap    sw      0       0" >> /etc/fstab'
+        command: 'fallocate -l 2G /swapfile ; chmod 600 /swapfile ; mkswap /swapfile ; swapon /swapfile ; echo "/swapfile       none    swap    sw      0       0" >> /etc/fstab'
         creates: /swapfile
+        path:
+          - /usr/bin
+          - /usr/sbin
     files:
       '/etc/cron.hourly/droplet-agent':
         ensure: absent
