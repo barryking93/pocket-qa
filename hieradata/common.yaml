@@ -42,6 +42,7 @@ pocketprotector::mta::aliases:
 pocketprotector::mta::domain: infrastructurenerds.com
 pocketprotector::mta::postfix::options::satellite: true
 pocketprotector::mta::postfix::config:
+  myorigin: infrastructurenerds.com
   relayhost: '10.124.0.2'
 pocketprotector::mta::postfix::transport:
   - "root@%{facts.fqdn} root@%{lookup('pocketprotector::mta::domain')}"

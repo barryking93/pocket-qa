@@ -29,7 +29,6 @@ nginx::nginx_locations:
 
 pocketprotector::monitoring::nagios::client::ip: 10.124.0.2
 
-
 pocketprotector::monitoring::snmp::ro_network: 127.0.0.0/8
 pocketprotector::monitoring::nagios::resources:
   contact:
@@ -45,6 +44,9 @@ pocketprotector::monitoring::nagios::resources:
   contactgroup:
     alerts:
       members: ifalerts
+
+pocketprotector::mta::postfix::config:
+  relayhost: ''
 
 pocketprotector::netsvc::nginx: true
 
