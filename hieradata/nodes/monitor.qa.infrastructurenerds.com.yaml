@@ -46,6 +46,7 @@ pocketprotector::monitoring::nagios::resources:
       members: ifalerts
 
 pocketprotector::mta::postfix::config:
+  mynetworks: 10.124.0.0/24
   relayhost: ''
 
 pocketprotector::netsvc::nginx: true
